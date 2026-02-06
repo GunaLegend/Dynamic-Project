@@ -1,0 +1,12 @@
+Jan 06, 2026 5:10:12 PM Log.ParentService parentMethod
+INFO: ParentService: INFO log
+Jan 06, 2026 5:10:12 PM Log.ParentService parentMethod
+WARNING: ParentService: WARNING log
+Jan 06, 2026 5:11:34 PM Log.ChildService childMethod
+INFO: ChildService: INFO log
+Jan 06, 2026 5:11:34 PM Log.ChildService childMethod
+SEVERE: ChildService: SEVERE log
+Jan 06, 2026 5:11:34 PM Log.ParentService parentMethod
+INFO: ParentService: INFO log
+Jan 06, 2026 5:11:34 PM Log.ParentService parentMethod
+WARNING: ParentService: WARNING log

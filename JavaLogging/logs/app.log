@@ -1,0 +1,9 @@
+2026-01-06 16:48:25,924 INFO  com.app - ParentService log
+2026-01-06 16:48:25,927 INFO  com.app.service - ChildService INFO log
+2026-01-06 16:48:25,928 ERROR com.app.service - ChildService ERROR log
+2026-01-06 17:43:17,773 INFO  com.app - ParentService log
+2026-01-06 17:43:17,777 INFO  com.app.service - ChildService INFO log
+2026-01-06 17:43:17,777 ERROR com.app.service - ChildService ERROR log
+2026-01-06 18:03:21,625 INFO  com.app - ParentService log
+2026-01-06 18:03:21,628 INFO  com.app.service - ChildService INFO log
+2026-01-06 18:03:21,628 ERROR com.app.service - ChildService ERROR log
